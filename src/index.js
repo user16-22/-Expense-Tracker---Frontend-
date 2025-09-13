@@ -4,6 +4,11 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+// ✅ Bootstrap CSS import
+import 'bootstrap/dist/css/bootstrap.min.css';
+// (optional) Bootstrap JS bundle for modal, dropdown, tooltip
+import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
